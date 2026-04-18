@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split living expenses!!!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Mooli&family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="container">
+
+        <h1>Split living expenses!!!</h1>
+
+        <form action="">
+            <p>Food expenses</p>
+            <span>
+                🥗<input type="text" id="food" placeholder="Food expenses...">
+            </span>
+            <p>Expenses for household</p>
+            <span>
+                ⛪<input type="text" id="household" placeholder="Expenses for household...">
+            </span>
+            <p>Expenses for entertainment</p>
+            <span>
+                🍹<input type="text" id="entertaiment" placeholder="Expenses for entertainment...">
+            </span>
+            <p>Unforressen expenses</p>
+            <span>
+                🪙<input type="text" id="unforressen" placeholder="Unforressen expenses...">
+            </span>
+            <p>👥Number of people👥</p>
+            <span>
+                <input type="text" id="people" placeholder="How many people?">
+            </span>
+            <p>📜Let's plan our budget!!!📜</p>            
+            <button id="travel">How much money will you set aside for travel?</button>
+                <select id="money">
+                    <option disabled>Select an option</option>
+                    <option value="0.30">This month i am rich, i can more! 30% 💗</option>
+                    <option value="0.20">I was given a bonus, so there is an oppotrunity! 20% 💙</option>
+                    <option value="0.10">Wll, i have some money this month! 10% 🤨</option>
+                    <option value="0.00" selected>I don't want to this month! 🤷‍♀️</option>
+                </select>
+            <button id="purchases">How much money will you set aside for major purchases?</button>
+                <select id="andMoney">
+                    <option disabled>Select an option</option>
+                    <option value="0.30">This month i am rich, i can more! 30% 💗</option>
+                    <option value="0.20">I was given a bonus, so there is an oppotrunity! 20% 💙</option>
+                    <option value="0.10">Wll, i have some money this month! 10% 🤨</option>
+                    <option value="0.00" selected>I don't want to this month! 🤷‍♀️</option>
+                </select>
+            <button id="btn">Calculate</button>
+        </form>
+
+        <div id="block">
+            <div id="amountFood">
+                <h4>Food expenses</h4>
+                <span>$</span>
+                <span id="foodPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountHousehold">
+                <h4>Expenses for household!</h4>
+                <span>$</span>
+                <span id="householdPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountEntertainment">
+                <h4>Expenses for entertainment</h4>
+                <span>$</span>
+                <span id="entertainmentPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountUnforressen">
+                <h4>Unforressen expenses</h4>
+                <span>$</span>
+                <span id="unforressenPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountTravel">
+                <h4>For travel</h4>
+                <span>$</span>
+                <span id="travelPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountMajorPurchases">
+                <h4>For major purchases</h4>
+                <span>$</span>
+                <span id="purchasesPerPerson"></span>
+                <span>per person</span>
+            </div>
+            <div id="amountTotal">
+                <h4>Total    
+                   <span>$</span>
+                   <span id="totalPerPerson"></span>
+                   <span>per person</span>
+                </h4>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="index.js"></script>
+</body>
+</html>
